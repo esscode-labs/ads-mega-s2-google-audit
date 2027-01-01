@@ -1,0 +1,3 @@
+campaign.name,ad_group.name,ad_group_ad.ad.id,ad_group_ad.status,ad_group_ad.policy_summary.approval_status,ad_group_ad.policy_summary.review_status
+Search - Tea Subscriptions,Subscriptions,9004,ENABLED,APPROVED_LIMITED,REVIEWED
+Search - Generic Broad,Tea Generic,9006,ENABLED,DISAPPROVED,REVIEWED

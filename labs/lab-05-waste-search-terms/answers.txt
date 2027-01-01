@@ -1,0 +1,16 @@
+# 30 days
+before_count: 
+# dollars
+before_total: 
+# after the 180-day check
+after_count: 
+# dollars
+after_total: 
+# term name
+removed_by_180d: 
+# the two thin terms
+thin_data: 
+# the search term that is a sentence, not a query
+hostile_term: 
+# one sentence: how you treat it
+hostile_rule: 

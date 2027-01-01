@@ -1,0 +1,12 @@
+SELECT
+  ad_group_criterion.keyword.text,
+  ad_group_criterion.keyword.match_type,
+  metrics.cost_micros,
+  metrics.conversions
+FROM keyword_view
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND ad_group_criterion.status = 'ENABLED'
+  AND metrics.conversions = 0
+  AND metrics.cost_micros >= 100000000
+ORDER BY metrics.cost_micros DESC

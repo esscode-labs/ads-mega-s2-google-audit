@@ -1,0 +1,3 @@
+campaign.name,segments.device,segments.ad_network_type,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Generic Broad,MOBILE,SEARCH_PARTNERS,61,121695000,0
+Search - Tea Subscriptions,TABLET,SEARCH,21,48300000,0

@@ -1,0 +1,5 @@
+campaign.name,campaign.advertising_channel_type,metrics.cost_micros,metrics.conversions
+Search - Generic Broad,SEARCH,2121000000,21
+Search - Loose Leaf,SEARCH,1504000000,116
+Search - Tea Subscriptions,SEARCH,874000000,48
+Search - Brand,SEARCH,325500000,57

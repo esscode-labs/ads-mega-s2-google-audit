@@ -1,0 +1,13 @@
+# TODO: add AND metrics.conversions = 0 before ORDER BY
+SELECT
+  campaign.name,
+  segments.device,
+  segments.ad_network_type,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+ORDER BY metrics.cost_micros DESC

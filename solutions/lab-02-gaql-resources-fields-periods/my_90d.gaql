@@ -1,0 +1,11 @@
+# Explicit 90-day window ending yesterday (2026-12-24).
+SELECT
+  campaign.name,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date BETWEEN '2026-09-26' AND '2026-12-24'
+  AND campaign.status != 'REMOVED'
+ORDER BY metrics.cost_micros DESC

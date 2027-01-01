@@ -1,0 +1,7 @@
+campaign.id,campaign.name,campaign.status,campaign.advertising_channel_type,campaign.bidding_strategy_type,campaign_budget.amount_micros
+115,Local Services - Tasting Room,ENABLED,LOCAL_SERVICES,MANUAL_CPC,20000000
+112,Search - Brand,ENABLED,SEARCH,MAXIMIZE_CONVERSIONS,15000000
+114,Search - Generic Broad,ENABLED,SEARCH,MAXIMIZE_CLICKS,80000000
+111,Search - Loose Leaf,ENABLED,SEARCH,TARGET_CPA,60000000
+113,Search - Tea Subscriptions,ENABLED,SEARCH,TARGET_CPA,40000000
+116,Search - Winter Promo,PAUSED,SEARCH,TARGET_CPA,25000000

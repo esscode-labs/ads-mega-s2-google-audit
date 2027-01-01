@@ -1,0 +1,2 @@
+source,leads_30d,note
+crm_unique_leads_from_ads,135,deduplicated by lead; the business source of truth (synthetic)

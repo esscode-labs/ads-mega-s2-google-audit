@@ -1,0 +1,4 @@
+noise_segment: Search - Tea Subscriptions TABLET on SEARCH: 21 clicks, 48.30 USD (5.5% of the campaign), zero conversions: too small to judge, noise
+watch_segment: Search - Generic Broad MOBILE on SEARCH_PARTNERS: 61 clicks, 121.70 USD, zero conversions: a real candidate to watch, not yet proven
+why: Criteria: clicks and share of the campaign's spend. Tablet is a tiny slice; search partners carry a real share of spend in the campaign that already loses most money.
+time_zone_sentence: Hours are in the account time zone (America/Denver); the client works in America/New_York, so a 2 pm peak in the report is 4 pm for the customer.

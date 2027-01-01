@@ -1,0 +1,4 @@
+ad_groups_without_approved_ad: none: Tea Generic keeps 9007 and Subscriptions keeps 9005 fully approved
+rewrite_candidate: 9005
+data_needed: Its conversions and cost per conversion against the other ads in Subscriptions over 30 and 180 days
+money_rule: Money spent is cost already paid; opportunity is value lost (limited ads, bad pages). Never add them into one total.

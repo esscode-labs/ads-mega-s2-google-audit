@@ -1,0 +1,15 @@
+# Purpose: The same campaign report over a long explicit window, to cross-check a 30-day finding.
+# Look for: Anything that looked bad over 30 days but has conversions over 180.
+# False-positive trap: LAST_90_DAYS is not a valid named range. Use LAST_30_DAYS or an explicit BETWEEN window. Replace the two dates with your own.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  metrics.cost_micros,
+  metrics.clicks,
+  metrics.conversions
+FROM campaign
+WHERE segments.date BETWEEN '2026-06-27' AND '2026-12-24'
+  AND campaign.status != 'REMOVED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+ORDER BY metrics.cost_micros DESC

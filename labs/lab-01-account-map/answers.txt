@@ -1,0 +1,14 @@
+# currency code
+currency: 
+# from the account
+account_time_zone: 
+# from the client brief (account_info.csv)
+client_time_zone: 
+# a number
+campaigns_in_audit: 
+# names and the reason
+excluded: 
+# one strategy per audited campaign
+bidding: 
+# one or two sentences
+report_first_lines: 

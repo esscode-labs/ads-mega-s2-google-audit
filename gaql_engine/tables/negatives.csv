@@ -1,0 +1,8 @@
+campaign.id,campaign_criterion.keyword.text,campaign_criterion.keyword.match_type,campaign_criterion.negative,campaign_criterion.status
+112,jobs,PHRASE,True,ENABLED
+114,jobs,PHRASE,True,ENABLED
+114,careers,PHRASE,True,ENABLED
+114,tea tracker,EXACT,True,REMOVED
+113,teapot,EXACT,True,ENABLED
+113,free,BROAD,True,ENABLED
+116,winter,PHRASE,True,ENABLED

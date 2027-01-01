@@ -1,0 +1,7 @@
+currency: USD
+account_time_zone: America/Denver
+client_time_zone: America/New_York
+campaigns_in_audit: 4
+excluded: Local Services - Tasting Room (not managed by us); Search - Winter Promo (paused, no spend)
+bidding: Personal Training TARGET_CPA; Brand MAXIMIZE_CONVERSIONS; Group Classes TARGET_CPA; Generic Broad MAXIMIZE_CLICKS
+report_first_lines: Currency USD; account time zone America/Denver (client: America/New_York); excluded: Local Services - Tasting Room, Search - Winter Promo (paused).

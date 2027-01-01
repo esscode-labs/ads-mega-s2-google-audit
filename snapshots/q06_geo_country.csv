@@ -1,0 +1,5 @@
+geographic_view.country_criterion_id,geographic_view.location_type,metrics.clicks,metrics.cost_micros,metrics.conversions
+2840,PRESENCE,2254,4985577500,255
+2124,PRESENCE,47,104410000,1
+2356,AREA_OF_INTEREST,33,73087000,0
+2826,AREA_OF_INTEREST,26,57425500,0

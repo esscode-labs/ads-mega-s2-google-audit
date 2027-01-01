@@ -1,0 +1,8 @@
+# keyword and reason
+low_qs_not_waste: 
+# keyword and reason
+empty_qs_not_waste: 
+# BROAD, PHRASE or EXACT
+waste_match_type: 
+# one sentence
+link_to_lab5: 

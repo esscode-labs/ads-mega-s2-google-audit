@@ -1,0 +1,4 @@
+device_rows: 15
+date_rows: 150
+explicit_90_day_filter: segments.date BETWEEN '2026-09-26' AND '2026-12-24'
+last_90_days_error: Invalid date range LAST_90_DAYS (INVALID_VALUE_WITH_DURING_OPERATOR)

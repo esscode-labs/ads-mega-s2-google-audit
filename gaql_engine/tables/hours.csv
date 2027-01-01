@@ -1,0 +1,121 @@
+campaign.name,segments.hour,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Loose Leaf,0,101,7,16467153,0
+Search - Loose Leaf,1,67,5,10978102,0
+Search - Loose Leaf,2,67,5,10978102,0
+Search - Loose Leaf,3,67,5,10978102,0
+Search - Loose Leaf,4,101,7,16467153,0
+Search - Loose Leaf,5,201,14,32934307,3
+Search - Loose Leaf,6,336,23,54890511,4
+Search - Loose Leaf,7,470,33,76846715,6
+Search - Loose Leaf,8,571,40,93313869,8
+Search - Loose Leaf,9,604,42,98802920,8
+Search - Loose Leaf,10,604,42,98802920,8
+Search - Loose Leaf,11,571,40,93313869,8
+Search - Loose Leaf,12,537,38,87824818,7
+Search - Loose Leaf,13,537,37,87824818,7
+Search - Loose Leaf,14,537,37,87824818,7
+Search - Loose Leaf,15,504,35,82335766,7
+Search - Loose Leaf,16,504,35,82335766,7
+Search - Loose Leaf,17,537,37,87824817,7
+Search - Loose Leaf,18,571,40,93313869,7
+Search - Loose Leaf,19,537,37,87824817,7
+Search - Loose Leaf,20,437,30,71357664,6
+Search - Loose Leaf,21,336,23,54890511,4
+Search - Loose Leaf,22,235,16,38423358,3
+Search - Loose Leaf,23,168,12,27445255,2
+Search - Brand,0,23,2,3563869,0
+Search - Brand,1,15,2,2375912,0
+Search - Brand,2,15,2,2375912,0
+Search - Brand,3,15,2,2375912,0
+Search - Brand,4,23,2,3563869,0
+Search - Brand,5,46,5,7127737,1
+Search - Brand,6,77,8,11879562,2
+Search - Brand,7,107,11,16631387,3
+Search - Brand,8,130,13,20195256,4
+Search - Brand,9,138,14,21383212,4
+Search - Brand,10,138,14,21383212,4
+Search - Brand,11,130,13,20195256,4
+Search - Brand,12,123,12,19007299,4
+Search - Brand,13,123,12,19007299,4
+Search - Brand,14,123,12,19007299,3
+Search - Brand,15,115,11,17819343,3
+Search - Brand,16,115,11,17819343,3
+Search - Brand,17,123,12,19007299,3
+Search - Brand,18,130,13,20195256,4
+Search - Brand,19,122,12,19007299,3
+Search - Brand,20,100,10,15443431,3
+Search - Brand,21,77,8,11879562,2
+Search - Brand,22,54,5,8315693,2
+Search - Brand,23,38,4,5939781,1
+Search - Tea Subscriptions,0,67,4,9569343,0
+Search - Tea Subscriptions,1,45,3,6379562,0
+Search - Tea Subscriptions,2,45,3,6379562,0
+Search - Tea Subscriptions,3,44,3,6379562,0
+Search - Tea Subscriptions,4,67,4,9569343,0
+Search - Tea Subscriptions,5,134,8,19138686,1
+Search - Tea Subscriptions,6,223,14,31897810,2
+Search - Tea Subscriptions,7,312,19,44656934,3
+Search - Tea Subscriptions,8,378,24,54226278,3
+Search - Tea Subscriptions,9,401,25,57416059,3
+Search - Tea Subscriptions,10,401,25,57416059,3
+Search - Tea Subscriptions,11,378,24,54226278,3
+Search - Tea Subscriptions,12,356,22,51036497,3
+Search - Tea Subscriptions,13,356,22,51036496,3
+Search - Tea Subscriptions,14,356,22,51036496,3
+Search - Tea Subscriptions,15,334,21,47846715,3
+Search - Tea Subscriptions,16,334,21,47846715,3
+Search - Tea Subscriptions,17,356,22,51036496,3
+Search - Tea Subscriptions,18,378,23,54226278,3
+Search - Tea Subscriptions,19,356,22,51036496,3
+Search - Tea Subscriptions,20,289,18,41467153,2
+Search - Tea Subscriptions,21,223,14,31897810,2
+Search - Tea Subscriptions,22,156,10,22328467,1
+Search - Tea Subscriptions,23,111,7,15948905,1
+Search - Generic Broad,0,271,11,23222628,0
+Search - Generic Broad,1,181,7,15481752,0
+Search - Generic Broad,2,181,7,15481752,0
+Search - Generic Broad,3,181,7,15481752,0
+Search - Generic Broad,4,271,11,23222628,0
+Search - Generic Broad,5,543,22,46445255,1
+Search - Generic Broad,6,905,37,77408759,1
+Search - Generic Broad,7,1267,52,108372263,1
+Search - Generic Broad,8,1539,63,131594890,1
+Search - Generic Broad,9,1629,66,139335766,2
+Search - Generic Broad,10,1629,66,139335766,2
+Search - Generic Broad,11,1539,63,131594890,1
+Search - Generic Broad,12,1448,59,123854015,1
+Search - Generic Broad,13,1448,59,123854015,1
+Search - Generic Broad,14,1448,59,123854015,1
+Search - Generic Broad,15,1358,55,116113139,1
+Search - Generic Broad,16,1358,55,116113139,1
+Search - Generic Broad,17,1448,59,123854015,1
+Search - Generic Broad,18,1539,63,131594890,1
+Search - Generic Broad,19,1448,59,123854015,1
+Search - Generic Broad,20,1177,48,100631387,1
+Search - Generic Broad,21,905,37,77408759,1
+Search - Generic Broad,22,634,26,54186131,1
+Search - Generic Broad,23,453,19,38704379,1
+Local Services - Tasting Room,0,0,1,4335766,0
+Local Services - Tasting Room,1,0,1,2890511,0
+Local Services - Tasting Room,2,0,1,2890511,0
+Local Services - Tasting Room,3,0,1,2890511,0
+Local Services - Tasting Room,4,0,1,4335766,0
+Local Services - Tasting Room,5,0,3,8671533,0
+Local Services - Tasting Room,6,0,4,14452555,0
+Local Services - Tasting Room,7,0,6,20233577,1
+Local Services - Tasting Room,8,0,8,24569343,1
+Local Services - Tasting Room,9,0,8,26014598,1
+Local Services - Tasting Room,10,0,8,26014598,1
+Local Services - Tasting Room,11,0,7,24569343,1
+Local Services - Tasting Room,12,0,7,23124088,1
+Local Services - Tasting Room,13,0,7,23124088,1
+Local Services - Tasting Room,14,0,7,23124088,1
+Local Services - Tasting Room,15,0,7,21678832,1
+Local Services - Tasting Room,16,0,7,21678832,1
+Local Services - Tasting Room,17,0,7,23124088,1
+Local Services - Tasting Room,18,0,7,24569343,1
+Local Services - Tasting Room,19,0,7,23124088,1
+Local Services - Tasting Room,20,0,6,18788321,1
+Local Services - Tasting Room,21,0,4,14452555,0
+Local Services - Tasting Room,22,0,3,10116788,0
+Local Services - Tasting Room,23,0,2,7226277,0

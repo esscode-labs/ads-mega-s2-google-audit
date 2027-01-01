@@ -1,0 +1,9 @@
+campaign.name,ad_group.name,ad_group.status,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Generic Broad,Tea Generic,ENABLED,5011,371,824945395,8
+Search - Loose Leaf,Loose Leaf,ENABLED,2785,214,494582951,23
+Search - Brand,Brand,ENABLED,3315,255,377347925,32
+Search - Tea Subscriptions,Subscriptions,ENABLED,2201,169,368294060,10
+Search - Generic Broad,Long Tail,ENABLED,96,8,17073826,2
+Search - Brand,Long Tail,ENABLED,132,11,16188517,1
+Search - Tea Subscriptions,Long Tail,ENABLED,72,6,13216594,0
+Search - Loose Leaf,Long Tail,ENABLED,48,4,9253629,1

@@ -1,0 +1,13 @@
+# Purpose: Read the negative keywords that already exist, before you propose new ones.
+# Look for: Terms you were about to suggest that are already blocked, and negatives that look too broad.
+# False-positive trap: An earlier change may have been made on purpose, in either direction. Read the live state, not an old report.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  campaign_criterion.keyword.text,
+  campaign_criterion.keyword.match_type
+FROM campaign_criterion
+WHERE campaign_criterion.negative = TRUE
+  AND campaign.status = 'ENABLED'
+  AND campaign_criterion.status = 'ENABLED'

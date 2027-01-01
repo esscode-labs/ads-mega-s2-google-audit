@@ -1,0 +1,18 @@
+# Purpose: The same terms over a long window, to remove false positives from the 30-day list.
+# Look for: Terms from the 30-day waste list that show conversions here.
+# False-positive trap: A generic word in a negative keyword can block wanted searches. Check which queries contain the word before you propose a negative.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  search_term_view.search_term,
+  campaign.name,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM search_term_view
+WHERE segments.date BETWEEN '2026-06-27' AND '2026-12-24'
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+  AND metrics.cost_micros > 0
+ORDER BY metrics.cost_micros DESC
+LIMIT 500

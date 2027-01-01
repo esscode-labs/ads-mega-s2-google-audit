@@ -1,0 +1,4 @@
+low_qs_not_waste: loose leaf tea (quality score 3, but 9 conversions in 30 days and 41 in 180)
+empty_qs_not_waste: matcha whisk (empty score: only 2 clicks, too little data)
+waste_match_type: BROAD
+link_to_lab5: Both are BROAD keywords in Search - Generic Broad, the campaign where all five wasteful search terms appeared: broad match feeds them

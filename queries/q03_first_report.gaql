@@ -1,0 +1,15 @@
+# Purpose: Your first report: one row per campaign for the last 30 days.
+# Look for: Cost, clicks, conversions per campaign. Convert micros to currency in code (divide by 1,000,000).
+# False-positive trap: A named date range such as LAST_30_DAYS ends yesterday and follows the ACCOUNT time zone, not yours.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status != 'REMOVED'
+ORDER BY metrics.cost_micros DESC

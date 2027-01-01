@@ -1,0 +1,10 @@
+campaign.name,campaign.status,ad_group.id,ad_group.name,ad_group.status
+Search - Brand,ENABLED,5001,Brand,ENABLED
+Search - Brand,ENABLED,5002,Long Tail,ENABLED
+Search - Generic Broad,ENABLED,5003,Long Tail,ENABLED
+Search - Generic Broad,ENABLED,5004,Tea Generic,ENABLED
+Search - Loose Leaf,ENABLED,5005,Long Tail,ENABLED
+Search - Loose Leaf,ENABLED,5006,Loose Leaf,ENABLED
+Search - Tea Subscriptions,ENABLED,5007,Long Tail,ENABLED
+Search - Tea Subscriptions,ENABLED,5008,Subscriptions,ENABLED
+Search - Winter Promo,PAUSED,5009,Winter Offer,ENABLED

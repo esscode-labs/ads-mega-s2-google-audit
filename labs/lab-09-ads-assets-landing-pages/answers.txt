@@ -1,0 +1,8 @@
+# none, or the group names
+ad_groups_without_approved_ad: 
+# one ad id
+rewrite_candidate: 
+# one sentence
+data_needed: 
+# One sentence
+money_rule:

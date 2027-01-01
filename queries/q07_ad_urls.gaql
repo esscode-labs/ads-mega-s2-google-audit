@@ -1,0 +1,19 @@
+# Purpose: Final URLs of ads that carry spend, to check the landing page matches the ad group.
+# Look for: The homepage as landing page for a specific ad group, old offers, and URLs you must test for a 404 outside the API.
+# False-positive trap: The API gives the URL, not whether the page loads. Test the URLs yourself with a plain request, politely and a few at a time.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  ad_group.name,
+  ad_group_ad.ad.id,
+  ad_group_ad.ad.final_urls,
+  metrics.cost_micros,
+  metrics.conversions
+FROM ad_group_ad
+WHERE campaign.status = 'ENABLED'
+  AND ad_group_ad.status != 'REMOVED'
+  AND ad_group_ad.ad.type = 'RESPONSIVE_SEARCH_AD'
+  AND segments.date DURING LAST_30_DAYS
+  AND metrics.impressions > 0
+ORDER BY metrics.cost_micros DESC

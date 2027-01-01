@@ -1,0 +1,151 @@
+campaign.name,segments.date,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions,metrics.all_conversions
+Search - Loose Leaf,2026-11-25,424,30,69351673,7,7
+Search - Loose Leaf,2026-11-26,408,28,66695759,6,6
+Search - Loose Leaf,2026-11-27,385,27,62918504,4,4
+Search - Loose Leaf,2026-11-28,286,20,46794440,4,4
+Search - Loose Leaf,2026-11-29,172,12,28119759,2,2
+Search - Loose Leaf,2026-11-30,327,23,53458634,5,5
+Search - Loose Leaf,2026-12-01,214,15,34951599,3,3
+Search - Loose Leaf,2026-12-02,386,27,63050245,5,5
+Search - Loose Leaf,2026-12-03,377,26,61637777,6,6
+Search - Loose Leaf,2026-12-04,285,20,46660976,3,3
+Search - Loose Leaf,2026-12-05,323,22,52852303,3,3
+Search - Loose Leaf,2026-12-06,278,19,45373511,3,3
+Search - Loose Leaf,2026-12-07,345,24,56446165,3,3
+Search - Loose Leaf,2026-12-08,260,18,42584691,4,4
+Search - Loose Leaf,2026-12-09,427,30,69819073,6,6
+Search - Loose Leaf,2026-12-10,336,23,54879433,3,3
+Search - Loose Leaf,2026-12-11,279,19,45686354,3,3
+Search - Loose Leaf,2026-12-12,299,21,48871468,3,3
+Search - Loose Leaf,2026-12-13,199,14,32495422,2,2
+Search - Loose Leaf,2026-12-14,233,16,38082114,3,3
+Search - Loose Leaf,2026-12-15,266,19,43546102,4,4
+Search - Loose Leaf,2026-12-16,296,21,48321836,4,4
+Search - Loose Leaf,2026-12-17,226,16,36931158,2,2
+Search - Loose Leaf,2026-12-18,304,21,49657947,3,3
+Search - Loose Leaf,2026-12-19,167,12,27230813,2,2
+Search - Loose Leaf,2026-12-20,309,21,50510962,5,5
+Search - Loose Leaf,2026-12-21,313,22,51222877,4,4
+Search - Loose Leaf,2026-12-22,359,25,58683066,5,5
+Search - Loose Leaf,2026-12-23,395,27,64560859,6,6
+Search - Loose Leaf,2026-12-24,322,22,52604480,3,3
+Search - Brand,2026-11-25,53,5,8268123,1,1
+Search - Brand,2026-11-26,92,9,14230802,2,2
+Search - Brand,2026-11-27,105,11,16222723,2,2
+Search - Brand,2026-11-28,72,7,11141087,2,2
+Search - Brand,2026-11-29,42,4,6536161,1,1
+Search - Brand,2026-11-30,83,8,12952465,3,3
+Search - Brand,2026-12-01,63,6,9802209,1,1
+Search - Brand,2026-12-02,53,5,8161768,1,1
+Search - Brand,2026-12-03,97,10,15028466,2,2
+Search - Brand,2026-12-04,53,5,8245591,1,1
+Search - Brand,2026-12-05,72,7,11155366,2,2
+Search - Brand,2026-12-06,41,4,6322876,1,1
+Search - Brand,2026-12-07,92,9,14253487,3,3
+Search - Brand,2026-12-08,102,10,15808249,3,3
+Search - Brand,2026-12-09,88,9,13586279,3,3
+Search - Brand,2026-12-10,92,9,14310707,3,3
+Search - Brand,2026-12-11,59,6,9088459,1,1
+Search - Brand,2026-12-12,47,5,7248631,2,2
+Search - Brand,2026-12-13,57,6,8851943,2,2
+Search - Brand,2026-12-14,96,10,14871762,3,3
+Search - Brand,2026-12-15,48,5,7494142,2,2
+Search - Brand,2026-12-16,68,7,10516893,2,2
+Search - Brand,2026-12-17,99,10,15416922,3,3
+Search - Brand,2026-12-18,48,5,7434903,1,1
+Search - Brand,2026-12-19,61,6,9463283,2,2
+Search - Brand,2026-12-20,45,5,6935352,1,1
+Search - Brand,2026-12-21,70,7,10804851,2,2
+Search - Brand,2026-12-22,61,6,9503033,2,2
+Search - Brand,2026-12-23,92,9,14253380,2,2
+Search - Brand,2026-12-24,49,5,7590087,1,1
+Search - Tea Subscriptions,2026-11-25,224,14,32043146,2,2
+Search - Tea Subscriptions,2026-11-26,227,14,32504822,2,2
+Search - Tea Subscriptions,2026-11-27,182,11,26103673,2,2
+Search - Tea Subscriptions,2026-11-28,149,9,21382869,1,1
+Search - Tea Subscriptions,2026-11-29,146,9,20954890,1,1
+Search - Tea Subscriptions,2026-11-30,147,9,21089343,1,1
+Search - Tea Subscriptions,2026-12-01,205,13,29378463,2,2
+Search - Tea Subscriptions,2026-12-02,211,13,30175520,2,2
+Search - Tea Subscriptions,2026-12-03,289,18,41362415,2,2
+Search - Tea Subscriptions,2026-12-04,298,19,42667490,2,2
+Search - Tea Subscriptions,2026-12-05,229,14,32819664,2,2
+Search - Tea Subscriptions,2026-12-06,180,11,25792603,2,2
+Search - Tea Subscriptions,2026-12-07,234,15,33507338,1,1
+Search - Tea Subscriptions,2026-12-08,146,9,20888775,2,2
+Search - Tea Subscriptions,2026-12-09,182,11,26148309,1,1
+Search - Tea Subscriptions,2026-12-10,255,16,36544332,2,2
+Search - Tea Subscriptions,2026-12-11,185,12,26501979,1,1
+Search - Tea Subscriptions,2026-12-12,241,15,34509752,2,2
+Search - Tea Subscriptions,2026-12-13,127,8,18229288,1,1
+Search - Tea Subscriptions,2026-12-14,190,12,27229546,2,2
+Search - Tea Subscriptions,2026-12-15,257,16,36806790,3,3
+Search - Tea Subscriptions,2026-12-16,215,13,30815354,1,1
+Search - Tea Subscriptions,2026-12-17,239,15,34275890,2,2
+Search - Tea Subscriptions,2026-12-18,132,8,18864689,1,1
+Search - Tea Subscriptions,2026-12-19,223,14,32031700,1,1
+Search - Tea Subscriptions,2026-12-20,158,10,22617418,1,1
+Search - Tea Subscriptions,2026-12-21,190,12,27227779,2,2
+Search - Tea Subscriptions,2026-12-22,201,13,28749842,1,1
+Search - Tea Subscriptions,2026-12-23,230,14,32930983,2,2
+Search - Tea Subscriptions,2026-12-24,208,13,29845338,1,1
+Search - Generic Broad,2026-11-25,560,23,47921509,0,0
+Search - Generic Broad,2026-11-26,718,29,61397438,0,0
+Search - Generic Broad,2026-11-27,735,30,62882423,1,1
+Search - Generic Broad,2026-11-28,602,24,51465416,0,0
+Search - Generic Broad,2026-11-29,951,39,81344822,1,1
+Search - Generic Broad,2026-11-30,732,30,62608415,1,1
+Search - Generic Broad,2026-12-01,1007,41,86131664,1,1
+Search - Generic Broad,2026-12-02,982,40,83985478,1,1
+Search - Generic Broad,2026-12-03,1094,44,93567394,1,1
+Search - Generic Broad,2026-12-04,1178,48,100714714,1,1
+Search - Generic Broad,2026-12-05,447,18,38221845,0,0
+Search - Generic Broad,2026-12-06,875,36,74824790,1,1
+Search - Generic Broad,2026-12-07,949,39,81153751,1,1
+Search - Generic Broad,2026-12-08,1068,43,91308179,1,1
+Search - Generic Broad,2026-12-09,646,26,55240942,0,0
+Search - Generic Broad,2026-12-10,1075,44,91963906,1,1
+Search - Generic Broad,2026-12-11,1163,47,99449346,1,1
+Search - Generic Broad,2026-12-12,947,39,81012492,1,1
+Search - Generic Broad,2026-12-13,450,18,38497714,0,0
+Search - Generic Broad,2026-12-14,587,24,50227406,0,0
+Search - Generic Broad,2026-12-15,964,39,82416992,1,1
+Search - Generic Broad,2026-12-16,603,25,51585437,0,0
+Search - Generic Broad,2026-12-17,711,29,60775200,1,1
+Search - Generic Broad,2026-12-18,582,24,49821982,1,1
+Search - Generic Broad,2026-12-19,876,36,74916088,1,1
+Search - Generic Broad,2026-12-20,674,27,57604942,0,0
+Search - Generic Broad,2026-12-21,905,37,77395877,1,1
+Search - Generic Broad,2026-12-22,1024,42,87584434,1,1
+Search - Generic Broad,2026-12-23,986,40,84351523,1,1
+Search - Generic Broad,2026-12-24,709,29,60627881,1,1
+Local Services - Tasting Room,2026-11-25,0,3,10676625,0,0
+Local Services - Tasting Room,2026-11-26,0,4,12781864,1,1
+Local Services - Tasting Room,2026-11-27,0,5,17149999,1,1
+Local Services - Tasting Room,2026-11-28,0,4,12806018,0,0
+Local Services - Tasting Room,2026-11-29,0,3,8669049,0,0
+Local Services - Tasting Room,2026-11-30,0,6,18705381,1,1
+Local Services - Tasting Room,2026-12-01,0,6,18413556,1,1
+Local Services - Tasting Room,2026-12-02,0,3,10042886,0,0
+Local Services - Tasting Room,2026-12-03,0,5,15832818,1,1
+Local Services - Tasting Room,2026-12-04,0,4,11636014,1,1
+Local Services - Tasting Room,2026-12-05,0,2,7298075,0,0
+Local Services - Tasting Room,2026-12-06,0,3,11401995,0,0
+Local Services - Tasting Room,2026-12-07,0,3,8265787,0,0
+Local Services - Tasting Room,2026-12-08,0,3,10497825,0,0
+Local Services - Tasting Room,2026-12-09,0,3,9730052,0,0
+Local Services - Tasting Room,2026-12-10,0,6,18972379,1,1
+Local Services - Tasting Room,2026-12-11,0,3,10660935,0,0
+Local Services - Tasting Room,2026-12-12,0,4,13573962,1,1
+Local Services - Tasting Room,2026-12-13,0,4,14143340,1,1
+Local Services - Tasting Room,2026-12-14,0,4,14765786,0,0
+Local Services - Tasting Room,2026-12-15,0,6,18609766,1,1
+Local Services - Tasting Room,2026-12-16,0,5,17401824,1,1
+Local Services - Tasting Room,2026-12-17,0,6,18424223,1,1
+Local Services - Tasting Room,2026-12-18,0,4,13596883,1,1
+Local Services - Tasting Room,2026-12-19,0,3,9980088,0,0
+Local Services - Tasting Room,2026-12-20,0,4,14818641,0,0
+Local Services - Tasting Room,2026-12-21,0,4,11589294,1,1
+Local Services - Tasting Room,2026-12-22,0,3,11332581,0,0
+Local Services - Tasting Room,2026-12-23,0,3,9377775,0,0
+Local Services - Tasting Room,2026-12-24,0,4,14844579,0,0

@@ -1,0 +1,8 @@
+# campaign, device, network and why
+noise_segment: 
+# campaign, device, network and why
+watch_segment: 
+# criteria used
+why: 
+# one sentence
+time_zone_sentence: 

@@ -1,0 +1,207 @@
+{
+ "data": [
+  {
+   "adset_id": "2001",
+   "adset_name": "LT-Broad-US",
+   "date_start": "2026-03-02",
+   "date_stop": "2026-03-02",
+   "spend": "26.78",
+   "impressions": "4492",
+   "frequency": "1.4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "53"
+    },
+    {
+     "action_type": "lead",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "adset_id": "2002",
+   "adset_name": "LT-Interest-Tea",
+   "date_start": "2026-03-02",
+   "date_stop": "2026-03-02",
+   "spend": "24.37",
+   "impressions": "4319",
+   "frequency": "3.9",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "51"
+    },
+    {
+     "action_type": "lead",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "adset_id": "2003",
+   "adset_name": "LT-Retarget-30d",
+   "date_start": "2026-03-02",
+   "date_stop": "2026-03-02",
+   "spend": "11.24",
+   "impressions": "1405",
+   "frequency": "2.1",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "adset_id": "2001",
+   "adset_name": "LT-Broad-US",
+   "date_start": "2026-03-03",
+   "date_stop": "2026-03-03",
+   "spend": "27.69",
+   "impressions": "4645",
+   "frequency": "1.4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "55"
+    },
+    {
+     "action_type": "lead",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "adset_id": "2002",
+   "adset_name": "LT-Interest-Tea",
+   "date_start": "2026-03-03",
+   "date_stop": "2026-03-03",
+   "spend": "19.48",
+   "impressions": "3452",
+   "frequency": "3.9",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "41"
+    },
+    {
+     "action_type": "lead",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "adset_id": "2003",
+   "adset_name": "LT-Retarget-30d",
+   "date_start": "2026-03-03",
+   "date_stop": "2026-03-03",
+   "spend": "11.31",
+   "impressions": "1413",
+   "frequency": "2.1",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "adset_id": "2001",
+   "adset_name": "LT-Broad-US",
+   "date_start": "2026-03-04",
+   "date_stop": "2026-03-04",
+   "spend": "33.94",
+   "impressions": "5693",
+   "frequency": "1.4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "68"
+    },
+    {
+     "action_type": "lead",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "adset_id": "2002",
+   "adset_name": "LT-Interest-Tea",
+   "date_start": "2026-03-04",
+   "date_stop": "2026-03-04",
+   "spend": "19.89",
+   "impressions": "3526",
+   "frequency": "3.9",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "42"
+    },
+    {
+     "action_type": "lead",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "adset_id": "2003",
+   "adset_name": "LT-Retarget-30d",
+   "date_start": "2026-03-04",
+   "date_stop": "2026-03-04",
+   "spend": "12.29",
+   "impressions": "1536",
+   "frequency": "2.1",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "adset_id": "2001",
+   "adset_name": "LT-Broad-US",
+   "date_start": "2026-03-05",
+   "date_stop": "2026-03-05",
+   "spend": "32.29",
+   "impressions": "5416",
+   "frequency": "1.4",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "65"
+    },
+    {
+     "action_type": "lead",
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "adset_id": "2002",
+   "adset_name": "LT-Interest-Tea",
+   "date_start": "2026-03-05",
+   "date_stop": "2026-03-05",
+   "spend": "21.16",
+   "impressions": "3750",
+   "frequency": "3.9",
+   "actions": [
+    {
+     "action_type": "link_click",
+     "value": "45"
+    },
+    {
+     "action_type": "lead",
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "paging": {
+  "cursors": {
+   "after": "cursor-page-2"
+  },
+  "next": "page2"
+ }
+}

@@ -1,0 +1,5 @@
+campaign.name,campaign.bidding_strategy_type,campaign_budget.amount_micros,metrics.cost_micros,metrics.conversions,metrics.search_impression_share,metrics.search_budget_lost_impression_share,metrics.search_rank_lost_impression_share
+Search - Loose Leaf,TARGET_CPA,60000000,1504000000,116,0.58,0.41,0.01
+Search - Brand,MAXIMIZE_CONVERSIONS,15000000,325500000,57,0.91,0.0,0.02
+Search - Tea Subscriptions,TARGET_CPA,40000000,874000000,48,0.47,0.08,0.38
+Search - Generic Broad,MAXIMIZE_CLICKS,80000000,2121000000,21,0.22,0.0,0.52

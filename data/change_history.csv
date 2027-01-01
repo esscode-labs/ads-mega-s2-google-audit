@@ -1,0 +1,15 @@
+change_id,time_utc,actor,client,resource,field,old_value,new_value
+C01,2026-12-21T15:02:00Z,owner@lumentea.example,UI,campaign:Search - Loose Leaf,budget,60.00,70.00
+C02,2026-12-21T15:10:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,negative_keyword,,free tea samples [EXACT]
+C03,2026-12-21T15:11:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,negative_keyword,,tea kettle repair [EXACT]
+C04,2026-12-21T15:12:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,negative_keyword,,how to cancel tea subscription [EXACT]
+C05,2026-12-22T09:30:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,budget,80.00,160.00
+C06,2026-12-22T11:00:00Z,marketing@lumentea.example,UI,ad:9006,status,PAUSED,ENABLED
+C07,2026-12-22T22:41:00Z,system:auto-apply,SYSTEM,campaign:Search - Generic Broad,keyword,,tea [BROAD]
+C08,2026-12-23T02:55:00Z,marketing@lumentea.example,UI,user:freelancer@outside.example,role,STANDARD,ADMIN
+C09,2026-12-23T14:00:00Z,owner@lumentea.example,UI,campaign:Search - Brand,target_cpa,12.00,14.00
+C10,2026-12-23T14:05:00Z,agent-apply@lumentea.example,API,ad_group:Tea Generic,status,ENABLED,PAUSED
+C11,2026-12-24T10:00:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,negative_keyword,,tea mug amazon [EXACT]
+C12,2026-12-24T10:01:00Z,agent-apply@lumentea.example,API,campaign:Search - Generic Broad,negative_keyword,,tea plant care pdf [EXACT]
+C13,2026-12-24T16:20:00Z,owner@lumentea.example,UI,campaign:Search - Tea Subscriptions,tablet_bid_adjustment,0%,-30%
+C14,2026-12-25T00:30:00Z,agent-apply@lumentea.example,API,campaign:Search - Loose Leaf,budget,70.00,75.00

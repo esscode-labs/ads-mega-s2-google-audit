@@ -1,0 +1,15 @@
+# Purpose: Compare 'conversions' with 'all_conversions' per campaign.
+# Look for: A large gap: all_conversions includes actions not used for bidding, so the gap shows how much secondary activity there is.
+# False-positive trap: A big gap is not an error by itself. It is the reason you must know which actions are primary before you judge cost per conversion.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  metrics.cost_micros,
+  metrics.conversions,
+  metrics.all_conversions,
+  metrics.conversions_value
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'

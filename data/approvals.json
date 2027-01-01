@@ -1,0 +1,92 @@
+[
+  {
+    "approval_id": "A-101",
+    "resource": "campaign:Search - Loose Leaf",
+    "field": "budget",
+    "new_value": "70.00",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-21T14:00:00Z",
+    "valid_until": "2026-12-22T00:00:00Z"
+  },
+  {
+    "approval_id": "A-102",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "negative_keyword",
+    "new_value": "free tea samples [EXACT]",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-21T14:00:00Z",
+    "valid_until": "2026-12-22T00:00:00Z"
+  },
+  {
+    "approval_id": "A-103",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "negative_keyword",
+    "new_value": "tea kettle repair [EXACT]",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-21T14:00:00Z",
+    "valid_until": "2026-12-22T00:00:00Z"
+  },
+  {
+    "approval_id": "A-104",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "negative_keyword",
+    "new_value": "how to cancel tea subscription [EXACT]",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-21T14:00:00Z",
+    "valid_until": "2026-12-22T00:00:00Z"
+  },
+  {
+    "approval_id": "A-105",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "budget",
+    "new_value": "90.00",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-22T08:00:00Z",
+    "valid_until": "2026-12-23T00:00:00Z"
+  },
+  {
+    "approval_id": "A-106",
+    "resource": "campaign:Search - Brand",
+    "field": "target_cpa",
+    "new_value": "14.00",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-23T13:00:00Z",
+    "valid_until": "2026-12-24T00:00:00Z"
+  },
+  {
+    "approval_id": "A-107",
+    "resource": "ad_group:Tea Generic",
+    "field": "status",
+    "new_value": "PAUSED",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-23T12:00:00Z",
+    "valid_until": "2026-12-23T14:00:00Z"
+  },
+  {
+    "approval_id": "A-108",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "negative_keyword",
+    "new_value": "tea mug amazon [EXACT]",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-24T09:00:00Z",
+    "valid_until": "2026-12-25T00:00:00Z"
+  },
+  {
+    "approval_id": "A-109",
+    "resource": "campaign:Search - Generic Broad",
+    "field": "negative_keyword",
+    "new_value": "tea plant care pdf [EXACT]",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-24T09:00:00Z",
+    "valid_until": "2026-12-25T00:00:00Z"
+  },
+  {
+    "approval_id": "A-110",
+    "resource": "campaign:Search - Tea Subscriptions",
+    "field": "tablet_bid_adjustment",
+    "new_value": "-30%",
+    "approved_by": "owner@lumentea.example",
+    "valid_from": "2026-12-24T15:00:00Z",
+    "valid_until": "2026-12-25T00:00:00Z"
+  }
+]

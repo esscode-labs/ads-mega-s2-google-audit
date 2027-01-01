@@ -1,0 +1,12 @@
+# Purpose: Read the account basics before you read any number.
+# Look for: currency_code and time_zone. Write both on the first line of your report.
+# False-positive trap: The time zone of the account can differ from the time zone of the business. Reports and day buckets follow the ACCOUNT time zone.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  customer.id,
+  customer.descriptive_name,
+  customer.currency_code,
+  customer.time_zone
+FROM customer
+LIMIT 1

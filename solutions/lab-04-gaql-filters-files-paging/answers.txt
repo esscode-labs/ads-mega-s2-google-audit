@@ -1,0 +1,12 @@
+before_count: 6
+after_count: 5
+sum_first10: 1131.45
+sum_all: 2120.90
+understated_by: 989.45
+campaign_status: WHERE
+period: WHERE
+zero_conversions_25_clicks: code
+cost_threshold_40: code
+shrink_1: Drop the segment (no segments.date): one row per campaign instead of one per campaign per day
+shrink_2: Shorten the window and filter in WHERE (enabled campaigns only, cost > 0, LIMIT after ORDER BY)
+command: python -m gaql_engine queries/q06_budget_limited.gaql --out out/budget_limited_30d.csv

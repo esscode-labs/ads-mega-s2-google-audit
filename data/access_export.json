@@ -1,0 +1,105 @@
+{
+  "account": "1234567890",
+  "exported_on": "2026-12-25",
+  "note": "synthetic; field names are invented for the course",
+  "allowed_domains": [
+    "lumentea.example",
+    "agency.example"
+  ],
+  "users": [
+    {
+      "email": "owner@lumentea.example",
+      "role": "ADMIN",
+      "two_factor": true,
+      "last_login_days": 3
+    },
+    {
+      "email": "marketing@lumentea.example",
+      "role": "ADMIN",
+      "two_factor": false,
+      "last_login_days": 5
+    },
+    {
+      "email": "freelancer@outside.example",
+      "role": "ADMIN",
+      "two_factor": null,
+      "last_login_days": 12
+    },
+    {
+      "email": "backup-admin@lumentea.example",
+      "role": "ADMIN",
+      "two_factor": null,
+      "last_login_days": 20
+    },
+    {
+      "email": "analyst@agency.example",
+      "role": "STANDARD",
+      "two_factor": true,
+      "last_login_days": 2
+    },
+    {
+      "email": "intern@lumentea.example",
+      "role": "STANDARD",
+      "two_factor": false,
+      "last_login_days": 40
+    },
+    {
+      "email": "exagency@old-agency.example",
+      "role": "STANDARD",
+      "two_factor": true,
+      "last_login_days": 212
+    },
+    {
+      "email": "reader@lumentea.example",
+      "role": "READ_ONLY",
+      "two_factor": false,
+      "last_login_days": 9
+    },
+    {
+      "email": "newhire@lumentea.example",
+      "role": "STANDARD",
+      "two_factor": true,
+      "last_login_days": 0
+    },
+    {
+      "email": "billing@lumentea.example",
+      "role": "READ_ONLY",
+      "two_factor": true,
+      "last_login_days": 30
+    }
+  ],
+  "api_tokens": [
+    {
+      "token_id": "tok-reporting",
+      "purpose": "weekly report script",
+      "needs": "read",
+      "scope": "read",
+      "owner": "owner@lumentea.example",
+      "last_used_days": 1
+    },
+    {
+      "token_id": "tok-agent",
+      "purpose": "assistant read-only audit",
+      "needs": "read",
+      "scope": "write",
+      "owner": "marketing@lumentea.example",
+      "last_used_days": 2
+    },
+    {
+      "token_id": "tok-old-sync",
+      "purpose": "old sync job",
+      "needs": "read",
+      "scope": "read",
+      "owner": "former@old-agency.example",
+      "last_used_days": 400
+    },
+    {
+      "token_id": "tok-upload",
+      "purpose": "offline upload job",
+      "needs": "write",
+      "scope": "write",
+      "owner": "owner@lumentea.example",
+      "last_used_days": 6
+    }
+  ]
+}

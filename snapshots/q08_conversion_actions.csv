@@ -1,0 +1,7 @@
+conversion_action.id,conversion_action.name,conversion_action.type,conversion_action.status,conversion_action.primary_for_goal,conversion_action.include_in_conversions_metric,conversion_action.counting_type,conversion_action.attribution_model_settings.attribution_model,conversion_action.click_through_lookback_window_days
+7001,Form Submit (site tag),WEBPAGE,ENABLED,True,True,ONE_PER_CLICK,GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN,30
+7002,Form Submit (GA4 import),GOOGLE_ANALYTICS_4_CUSTOM,ENABLED,True,True,ONE_PER_CLICK,GOOGLE_ADS_LAST_CLICK,30
+7003,Phone Call from Ad,AD_CALL,ENABLED,True,True,ONE_PER_CLICK,GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN,30
+7004,Gift Card Purchase (thank-you page),WEBPAGE,ENABLED,True,True,ONE_PER_CLICK,GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN,30
+7005,Product Page View,WEBPAGE,ENABLED,False,False,MANY_PER_CLICK,GOOGLE_ADS_LAST_CLICK,30
+7006,Local Services Phone Lead,LOCAL_SERVICES_AD_PHONE_CALL,ENABLED,True,True,ONE_PER_CLICK,GOOGLE_SEARCH_ATTRIBUTION_DATA_DRIVEN,30

@@ -1,0 +1,6 @@
+campaign.name,campaign_criterion.keyword.text,campaign_criterion.keyword.match_type
+Search - Brand,jobs,PHRASE
+Search - Generic Broad,jobs,PHRASE
+Search - Generic Broad,careers,PHRASE
+Search - Tea Subscriptions,teapot,EXACT
+Search - Tea Subscriptions,free,BROAD

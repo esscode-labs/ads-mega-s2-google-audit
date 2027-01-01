@@ -1,0 +1,6 @@
+# the change id that could cost the most money
+biggest_risk: 
+# who you ask first about the unapproved changes
+who_to_ask: 
+# one sentence: which time zone the history uses and how you compare it with the account
+time_zone_note: 

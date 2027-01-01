@@ -1,0 +1,20 @@
+# Purpose: Search terms that spent money, with their campaign and ad group.
+# Look for: In code: spend above your threshold AND zero conversions AND enough clicks. Sum it: that is a possible loss, not a proven one.
+# False-positive trap: Thin data and delayed conversions. Re-run over 180 days (q05_search_terms_180d.gaql) and drop every term that converted. The report also hides rare queries, so the total is incomplete.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  search_term_view.search_term,
+  campaign.name,
+  ad_group.name,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM search_term_view
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+  AND metrics.cost_micros > 0
+ORDER BY metrics.cost_micros DESC
+LIMIT 200

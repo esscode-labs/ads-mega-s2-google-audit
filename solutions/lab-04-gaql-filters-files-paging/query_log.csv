@@ -1,0 +1,10 @@
+query_file,period,rows,result_file,date
+-,LAST_30_DAYS,1,data/account_info.csv,2026-12-26
+-,LAST_30_DAYS,8,data/ads.csv,2026-12-26
+-,LAST_30_DAYS,6,data/campaigns.csv,2026-12-26
+-,LAST_30_DAYS,14,data/change_history.csv,2026-12-26
+-,LAST_30_DAYS,6,data/conversion_actions.csv,2026-12-26
+-,LAST_30_DAYS,1,data/crm_leads_30d.csv,2026-12-26
+-,LAST_30_DAYS,16,data/devices.csv,2026-12-26
+-,LAST_30_DAYS,12,data/keywords.csv,2026-12-26
+-,LAST_30_DAYS,36,data/search_terms.csv,2026-12-26

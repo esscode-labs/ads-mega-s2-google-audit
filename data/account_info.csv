@@ -1,0 +1,2 @@
+customer_id,descriptive_name,currency_code,time_zone,service_area_time_zone_from_client_brief
+1234567890,Lumen Tea Co. (fictional),USD,America/Denver,America/New_York

@@ -1,0 +1,19 @@
+# Purpose: Ad strength of every responsive search ad that has served.
+# Look for: POOR and AVERAGE ads that carry real spend.
+# False-positive trap: Ad strength is a guide to asset variety, not a measure of results. A POOR ad can convert well. Rank by spend and decide with conversions.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  ad_group.name,
+  ad_group_ad.ad.id,
+  ad_group_ad.ad_strength,
+  metrics.cost_micros,
+  metrics.conversions
+FROM ad_group_ad
+WHERE campaign.status = 'ENABLED'
+  AND ad_group_ad.status != 'REMOVED'
+  AND ad_group_ad.ad.type = 'RESPONSIVE_SEARCH_AD'
+  AND segments.date DURING LAST_30_DAYS
+  AND metrics.impressions > 0
+ORDER BY metrics.cost_micros DESC

@@ -1,0 +1,2 @@
+rank_sentence: Generic Broad loses 0% of impressions to budget but 52% to rank: more budget would buy nothing, the fix is bids, quality and relevance.
+caveat: Cost per conversion is not final until tracking is checked (Section 4 teaches how to prove it): the numbers are provisional.

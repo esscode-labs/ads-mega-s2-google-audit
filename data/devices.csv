@@ -1,0 +1,17 @@
+campaign.name,segments.device,segments.ad_network_type,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Loose Leaf,MOBILE,SEARCH,349,820150000,72
+Search - Loose Leaf,DESKTOP,SEARCH,217,509950000,39
+Search - Loose Leaf,TABLET,SEARCH,36,84600000,5
+Search - Loose Leaf,MOBILE,SEARCH_PARTNERS,38,84835000,3
+Search - Brand,MOBILE,SEARCH,114,176700000,35
+Search - Brand,DESKTOP,SEARCH,71,110050000,19
+Search - Brand,TABLET,SEARCH,12,18600000,2
+Search - Brand,MOBILE,SEARCH_PARTNERS,13,19142500,2
+Search - Tea Subscriptions,MOBILE,SEARCH,207,476100000,30
+Search - Tea Subscriptions,DESKTOP,SEARCH,129,296700000,16
+Search - Tea Subscriptions,TABLET,SEARCH,21,48300000,0
+Search - Tea Subscriptions,MOBILE,SEARCH_PARTNERS,23,50255000,1
+Search - Generic Broad,MOBILE,SEARCH,551,1157100000,13
+Search - Generic Broad,DESKTOP,SEARCH,342,718200000,7
+Search - Generic Broad,TABLET,SEARCH,57,119700000,1
+Search - Generic Broad,MOBILE,SEARCH_PARTNERS,61,121695000,0

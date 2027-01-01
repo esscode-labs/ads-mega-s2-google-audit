@@ -1,0 +1,4 @@
+[
+  {"alias": "lumen-g1", "platform": "search-ads", "account_id": "G-0001", "currency": "USD", "time_zone": "America/New_York", "access": "read-only", "money_unit": "micros (1,000,000 = 1 currency unit)"},
+  {"alias": "lumen-m1", "platform": "social-ads", "account_id": "M-0001", "currency": "USD", "time_zone": "America/Los_Angeles", "access": "read-only", "money_unit": "decimal string in account currency"}
+]

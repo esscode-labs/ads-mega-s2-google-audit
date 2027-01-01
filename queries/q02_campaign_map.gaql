@@ -1,0 +1,15 @@
+# Purpose: Map the account: every campaign with type, status, bidding strategy and daily budget.
+# Look for: Campaign types you do not manage (for example local services), paused campaigns that still carry budget, strategies that look odd for the goal.
+# False-positive trap: Never use FROM customer for performance: it mixes in campaign types you may not manage. Report from FROM campaign and filter the type.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.id,
+  campaign.name,
+  campaign.status,
+  campaign.advertising_channel_type,
+  campaign.bidding_strategy_type,
+  campaign_budget.amount_micros
+FROM campaign
+WHERE campaign.status != 'REMOVED'
+ORDER BY campaign.name

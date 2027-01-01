@@ -1,0 +1,15 @@
+# Purpose: Add a date segment: one row per campaign per day.
+# Look for: Sudden jumps or drops in cost or conversions, and zero-conversion days that line up with a tracking change.
+# False-positive trap: A segment multiplies the rows. 8 campaigns x 30 days = 240 rows.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  segments.date,
+  metrics.cost_micros,
+  metrics.clicks,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+ORDER BY segments.date, campaign.name

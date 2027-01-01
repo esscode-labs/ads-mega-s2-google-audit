@@ -1,0 +1,14 @@
+# Purpose: Conversions and cost by hour of day (account time zone).
+# Look for: Hours with steady spend and no conversions, and the hours that carry the conversions.
+# False-positive trap: Hours are in the ACCOUNT time zone. A 2 pm peak in the report may be 3 pm for your customer. Write the zone next to every hour chart.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  segments.hour,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'

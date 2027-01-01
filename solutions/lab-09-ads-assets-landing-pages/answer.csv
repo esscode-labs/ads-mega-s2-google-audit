@@ -1,0 +1,5 @@
+ad_id,problem,what_to_check_next
+9004,APPROVED_LIMITED: shows with limits,Which regions are limited; lost impressions not wasted money; does the group keep a fully approved ad
+9005,Ad strength POOR with real spend (110 USD in 30 days),Its conversions and cost per conversion before any rewrite; the ad lands on the homepage
+9006,DISAPPROVED: does not serve,Whether Tea Generic still has an approved ad (9007 does) and the policy reason
+9008,Ad strength POOR with small spend,Its landing page (next lesson) before deciding a rewrite

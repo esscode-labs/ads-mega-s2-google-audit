@@ -1,0 +1,8 @@
+campaign.name,ad_group.name,ad_group_ad.ad.id,ad_group_ad.ad_strength,metrics.cost_micros,metrics.conversions
+Search - Generic Broad,Tea Generic,9007,AVERAGE,824945395,8
+Search - Brand,Brand,9003,GOOD,377347925,32
+Search - Loose Leaf,Loose Leaf,9001,EXCELLENT,296749771,14
+Search - Tea Subscriptions,Subscriptions,9004,AVERAGE,257805842,7
+Search - Loose Leaf,Loose Leaf,9002,GOOD,197833180,9
+Search - Tea Subscriptions,Subscriptions,9005,POOR,110488218,3
+Search - Generic Broad,Long Tail,9008,POOR,17073826,2

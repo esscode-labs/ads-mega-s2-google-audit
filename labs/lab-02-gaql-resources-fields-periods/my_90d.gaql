@@ -1,0 +1,11 @@
+# TODO: LAST_90_DAYS is not a valid range. Replace the condition with segments.date BETWEEN '...' AND '...' (90 days ending 2026-12-24).
+SELECT
+  campaign.name,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_90_DAYS
+  AND campaign.status != 'REMOVED'
+ORDER BY metrics.cost_micros DESC

@@ -1,0 +1,18 @@
+# Purpose: Budget and impression share lost, to separate budget-limited winners from unlimited losers.
+# Look for: In code: low cost per conversion AND a large share lost to budget means a capped winner. High cost per conversion with no budget loss means spend that is not earning.
+# False-positive trap: Share lost to budget is an estimate, not a promise. And cost per conversion is only as good as the tracking: finish lesson 8 before you move any budget on paper.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  campaign.bidding_strategy_type,
+  campaign_budget.amount_micros,
+  metrics.cost_micros,
+  metrics.conversions,
+  metrics.search_impression_share,
+  metrics.search_budget_lost_impression_share,
+  metrics.search_rank_lost_impression_share
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type = 'SEARCH'

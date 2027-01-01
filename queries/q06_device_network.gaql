@@ -1,0 +1,17 @@
+# Purpose: Spend and conversions by device and network, per campaign.
+# Look for: In code: a segment with a real share of spend and zero conversions.
+# False-positive trap: Small segments are noisy. Three conversions against zero is not a reason to switch a device off. Phones often assist a conversion that closes on a computer.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  segments.device,
+  segments.ad_network_type,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+ORDER BY metrics.cost_micros DESC

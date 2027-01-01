@@ -1,0 +1,12 @@
+# Purpose: Conversions and all_conversions per conversion action name.
+# Look for: Actions with zero in both columns (never fire), and pairs of actions with near-identical counts (double counting).
+# False-positive trap: segments.conversion_action_name cannot be combined with cost metrics in one query. Compute cost per conversion in code from a different query.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  segments.conversion_action_name,
+  metrics.conversions,
+  metrics.all_conversions
+FROM campaign
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status != 'REMOVED'

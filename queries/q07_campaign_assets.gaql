@@ -1,0 +1,14 @@
+# Purpose: Which assets (sitelinks, callouts, snippets) each enabled campaign carries.
+# Look for: Required extras missing on a campaign: sitelink, callout, structured snippet.
+# False-positive trap: campaign.status must be in the SELECT list when you filter on it in this resource, or the query is rejected.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.id,
+  campaign.name,
+  campaign.status,
+  campaign_asset.asset,
+  campaign_asset.field_type,
+  campaign_asset.status
+FROM campaign_asset
+WHERE campaign.status = 'ENABLED'

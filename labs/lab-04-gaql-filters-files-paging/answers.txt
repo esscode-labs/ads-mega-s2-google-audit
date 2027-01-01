@@ -1,0 +1,24 @@
+# cost >= 40 and zero conversions in 30 days
+before_count: 
+# after the conversions_180d check
+after_count: 
+# dollars, two decimals
+sum_first10: 
+# dollars
+sum_all: 
+# dollars
+understated_by: 
+# WHERE or code
+campaign_status: 
+# WHERE or code
+period: 
+# WHERE or code
+zero_conversions_25_clicks: 
+# WHERE or code
+cost_threshold_40: 
+# first way
+shrink_1: 
+# second way
+shrink_2: 
+# a full command line
+command: 

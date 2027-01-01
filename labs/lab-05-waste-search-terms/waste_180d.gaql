@@ -1,0 +1,13 @@
+# TODO: same two conditions on the 180-day window
+SELECT
+  search_term_view.search_term,
+  metrics.cost_micros,
+  metrics.clicks,
+  metrics.conversions
+FROM search_term_view
+WHERE segments.date BETWEEN '2026-06-27' AND '2026-12-24'
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+  AND metrics.cost_micros > 0
+ORDER BY metrics.cost_micros DESC
+LIMIT 500

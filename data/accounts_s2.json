@@ -1,0 +1,3 @@
+[
+  {"alias": "lumen-g2", "platform": "search-ads", "account_id": "1234567890", "currency": "USD", "time_zone": "America/Denver", "access": "read-only", "money_unit": "micros (1,000,000 = 1 currency unit)", "client_brief_time_zone": "America/New_York"}
+]

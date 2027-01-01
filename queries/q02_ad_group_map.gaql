@@ -1,0 +1,14 @@
+# Purpose: Count and name the ad groups under each campaign.
+# Look for: Campaigns with one huge ad group or dozens of tiny ones, and ad groups that are enabled inside a paused campaign.
+# False-positive trap: An ENABLED ad group inside a PAUSED campaign does not serve. Read both statuses, never one.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  campaign.status,
+  ad_group.id,
+  ad_group.name,
+  ad_group.status
+FROM ad_group
+WHERE ad_group.status != 'REMOVED'
+ORDER BY campaign.name, ad_group.name

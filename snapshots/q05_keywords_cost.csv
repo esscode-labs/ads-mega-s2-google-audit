@@ -1,0 +1,13 @@
+campaign.name,ad_group.name,ad_group_criterion.keyword.text,ad_group_criterion.keyword.match_type,ad_group_criterion.quality_info.quality_score,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Generic Broad,Tea Generic,cheap tea,BROAD,4,2280,190,408500000,0
+Search - Generic Broad,Tea Generic,tea,BROAD,3,2040,170,360400000,0
+Search - Loose Leaf,Loose Leaf,loose leaf tea near me,PHRASE,8,1800,150,345000000,16
+Search - Generic Broad,Tea Generic,tea shop near me,PHRASE,6,1920,160,328000000,4
+Search - Generic Broad,Tea Generic,best tea,BROAD,5,1680,140,294000000,2
+Search - Loose Leaf,Loose Leaf,loose leaf tea,PHRASE,3,1440,120,288000000,9
+Search - Tea Subscriptions,Subscriptions,tea subscription box,PHRASE,7,1320,110,242000000,8
+Search - Brand,Brand,lumen tea,EXACT,10,1800,150,225000000,22
+Search - Loose Leaf,Loose Leaf,green tea loose leaf,PHRASE,7,1140,95,223250000,9
+Search - Tea Subscriptions,Subscriptions,tea of the month,PHRASE,6,1080,90,202500000,5
+Search - Loose Leaf,Loose Leaf,black tea loose leaf,EXACT,8,720,60,138000000,6
+Search - Tea Subscriptions,Subscriptions,matcha whisk,EXACT,,24,2,4400000,0

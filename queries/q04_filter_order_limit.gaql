@@ -1,0 +1,17 @@
+# Purpose: Filters, ordering and a limit: the 25 most expensive enabled campaigns in a custom window.
+# Look for: The head of the cost distribution. Confirm your total with a second, unlimited query.
+# False-positive trap: LIMIT cuts rows after sorting. Without ORDER BY, LIMIT 25 returns an arbitrary 25, not the top 25.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  campaign.advertising_channel_type,
+  metrics.cost_micros,
+  metrics.conversions
+FROM campaign
+WHERE segments.date BETWEEN '2026-12-01' AND '2026-12-24'
+  AND campaign.status = 'ENABLED'
+  AND campaign.advertising_channel_type != 'LOCAL_SERVICES'
+  AND metrics.cost_micros > 0
+ORDER BY metrics.cost_micros DESC
+LIMIT 25

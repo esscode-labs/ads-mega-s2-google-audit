@@ -1,0 +1,22 @@
+# Purpose: Keywords with cost, conversions and quality score.
+# Look for: In code: high cost and zero conversions; separately, quality score 3 or lower.
+# False-positive trap: An empty quality score means too few impressions, not a bad score. A low score with good conversions is not waste.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  ad_group.name,
+  ad_group_criterion.keyword.text,
+  ad_group_criterion.keyword.match_type,
+  ad_group_criterion.quality_info.quality_score,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM keyword_view
+WHERE segments.date DURING LAST_30_DAYS
+  AND campaign.status = 'ENABLED'
+  AND ad_group.status = 'ENABLED'
+  AND ad_group_criterion.status = 'ENABLED'
+  AND metrics.impressions > 0
+ORDER BY metrics.cost_micros DESC

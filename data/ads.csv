@@ -1,0 +1,9 @@
+campaign.id,campaign.name,ad_group.name,ad_group_ad.ad.id,ad_group_ad.status,ad_group_ad.policy_summary.approval_status,ad_group_ad.ad_strength,ad_group_ad.ad.final_urls,final_url_http_status_checked_by_you
+111,Search - Loose Leaf,Loose Leaf,9001,ENABLED,APPROVED,EXCELLENT,https://www.lumentea.example/loose-leaf,200
+111,Search - Loose Leaf,Loose Leaf,9002,ENABLED,APPROVED,GOOD,https://www.lumentea.example/loose-leaf,200
+112,Search - Brand,Brand,9003,ENABLED,APPROVED,GOOD,https://www.lumentea.example/,200
+113,Search - Tea Subscriptions,Subscriptions,9004,ENABLED,APPROVED_LIMITED,AVERAGE,https://www.lumentea.example/subscriptions,200
+113,Search - Tea Subscriptions,Subscriptions,9005,ENABLED,APPROVED,POOR,https://www.lumentea.example/,200
+114,Search - Generic Broad,Tea Generic,9006,ENABLED,DISAPPROVED,AVERAGE,https://www.lumentea.example/shop,200
+114,Search - Generic Broad,Tea Generic,9007,ENABLED,APPROVED,AVERAGE,https://www.lumentea.example/,200
+114,Search - Generic Broad,Long Tail,9008,ENABLED,APPROVED,POOR,https://www.lumentea.example/old-offer,404

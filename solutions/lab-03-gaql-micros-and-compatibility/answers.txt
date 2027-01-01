@@ -1,0 +1,2 @@
+rule_broken: Incompatible fields: segments.conversion_action_name cannot be selected together with cost metrics. Fix: remove one of the two and compute cost per conversion in code from a different query.
+broken_tag_pattern: A campaign whose daily conversions drop to zero from one day on while clicks and cost stay normal.

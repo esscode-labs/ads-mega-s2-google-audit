@@ -1,0 +1,19 @@
+# Purpose: Cross-resource fields: ad group metrics with the parent campaign name and status in the same row.
+# Look for: Ad groups with spend and zero conversions, labeled with their campaign so you act on the right object.
+# False-positive trap: Not every field combines with every resource. If the API rejects a query, you picked an incompatible combination: remove fields one by one.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  ad_group.name,
+  ad_group.status,
+  metrics.impressions,
+  metrics.clicks,
+  metrics.cost_micros,
+  metrics.conversions
+FROM ad_group
+WHERE campaign.status = 'ENABLED'
+  AND ad_group.status != 'REMOVED'
+  AND segments.date DURING LAST_30_DAYS
+  AND metrics.impressions > 0
+ORDER BY metrics.cost_micros DESC

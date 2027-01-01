@@ -1,0 +1,15 @@
+# Purpose: Ads that do not run, or run with limits.
+# Look for: Each row is a disapproved or limited ad. Then check whether the ad group still has at least one fully approved ad.
+# False-positive trap: A policy limit can apply to some regions only. It is lost impressions, not wasted money. Do not add it to the waste total.
+# Header lines start with '#'. GAQL has no comments: strip them before sending (run_gaql_to_csv.py does it).
+
+SELECT
+  campaign.name,
+  ad_group.name,
+  ad_group_ad.ad.id,
+  ad_group_ad.status,
+  ad_group_ad.policy_summary.approval_status,
+  ad_group_ad.policy_summary.review_status
+FROM ad_group_ad
+WHERE ad_group_ad.status != 'REMOVED'
+  AND ad_group_ad.policy_summary.approval_status IN ('DISAPPROVED', 'APPROVED_LIMITED')

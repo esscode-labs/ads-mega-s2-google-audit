@@ -1,0 +1,11 @@
+campaign.id,campaign.name,ad_group.id,ad_group.name,ad_group.status,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions
+112,Search - Brand,5001,Brand,ENABLED,3315,255,377347925,32
+112,Search - Brand,5002,Long Tail,ENABLED,132,11,16188517,1
+114,Search - Generic Broad,5003,Long Tail,ENABLED,96,8,17073826,2
+114,Search - Generic Broad,5004,Tea Generic,ENABLED,5011,371,824945395,8
+111,Search - Loose Leaf,5005,Long Tail,ENABLED,48,4,9253629,1
+111,Search - Loose Leaf,5006,Loose Leaf,ENABLED,2785,214,494582951,23
+113,Search - Tea Subscriptions,5007,Long Tail,ENABLED,72,6,13216594,0
+113,Search - Tea Subscriptions,5008,Subscriptions,ENABLED,2201,169,368294060,10
+116,Search - Winter Promo,5009,Winter Offer,ENABLED,0,0,0,0
+114,Search - Generic Broad,5010,Old Test,REMOVED,0,0,0,0

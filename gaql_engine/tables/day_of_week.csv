@@ -1,0 +1,36 @@
+campaign.name,segments.day_of_week,metrics.impressions,metrics.clicks,metrics.cost_micros,metrics.conversions
+Search - Loose Leaf,MONDAY,1383,96,226165414,18
+Search - Loose Leaf,TUESDAY,1453,101,237473684,18
+Search - Loose Leaf,WEDNESDAY,1522,106,248781955,19
+Search - Loose Leaf,THURSDAY,1453,101,237473684,18
+Search - Loose Leaf,FRIDAY,1314,92,214857143,17
+Search - Loose Leaf,SATURDAY,1107,77,180932331,14
+Search - Loose Leaf,SUNDAY,968,67,158315789,12
+Search - Brand,MONDAY,316,32,48947368,9
+Search - Brand,TUESDAY,332,33,51394737,9
+Search - Brand,WEDNESDAY,347,35,53842105,9
+Search - Brand,THURSDAY,331,33,51394737,9
+Search - Brand,FRIDAY,300,30,46500000,8
+Search - Brand,SATURDAY,253,25,39157895,7
+Search - Brand,SUNDAY,221,22,34263158,6
+Search - Tea Subscriptions,MONDAY,917,57,131428571,7
+Search - Tea Subscriptions,TUESDAY,963,60,138000000,8
+Search - Tea Subscriptions,WEDNESDAY,1009,63,144571429,8
+Search - Tea Subscriptions,THURSDAY,963,60,138000000,7
+Search - Tea Subscriptions,FRIDAY,872,54,124857143,7
+Search - Tea Subscriptions,SATURDAY,734,46,105142857,6
+Search - Tea Subscriptions,SUNDAY,642,40,92000000,5
+Search - Generic Broad,MONDAY,3729,152,318947368,3
+Search - Generic Broad,TUESDAY,3916,160,334894737,3
+Search - Generic Broad,WEDNESDAY,4102,167,350842105,4
+Search - Generic Broad,THURSDAY,3916,159,334894737,3
+Search - Generic Broad,FRIDAY,3543,144,303000000,3
+Search - Generic Broad,SATURDAY,2983,122,255157895,3
+Search - Generic Broad,SUNDAY,2611,106,223263158,2
+Local Services - Tasting Room,MONDAY,0,18,59548872,2
+Local Services - Tasting Room,TUESDAY,0,19,62526316,2
+Local Services - Tasting Room,WEDNESDAY,0,20,65503759,2
+Local Services - Tasting Room,THURSDAY,0,19,62526316,2
+Local Services - Tasting Room,FRIDAY,0,17,56571429,2
+Local Services - Tasting Room,SATURDAY,0,14,47639098,2
+Local Services - Tasting Room,SUNDAY,0,13,41684210,2

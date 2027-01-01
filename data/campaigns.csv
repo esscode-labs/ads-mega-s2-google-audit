@@ -1,0 +1,7 @@
+campaign.id,campaign.name,campaign.status,campaign.advertising_channel_type,campaign.bidding_strategy_type,campaign_budget.amount_micros,metrics.cost_micros,metrics.impressions,metrics.clicks,metrics.conversions,metrics.all_conversions,metrics.search_impression_share,metrics.search_budget_lost_impression_share,metrics.search_rank_lost_impression_share
+111,Search - Loose Leaf,ENABLED,SEARCH,TARGET_CPA,60000000,1504000000,9200,640,116,116,0.58,0.41,0.01
+112,Search - Brand,ENABLED,SEARCH,MAXIMIZE_CONVERSIONS,15000000,325500000,2100,210,57,57,0.91,0.0,0.02
+113,Search - Tea Subscriptions,ENABLED,SEARCH,TARGET_CPA,40000000,874000000,6100,380,48,48,0.47,0.08,0.38
+114,Search - Generic Broad,ENABLED,SEARCH,MAXIMIZE_CLICKS,80000000,2121000000,24800,1010,21,21,0.22,0.0,0.52
+115,Local Services - Tasting Room,ENABLED,LOCAL_SERVICES,MANUAL_CPC,20000000,396000000,0,120,14,14,0.0,0.0,0.0
+116,Search - Winter Promo,PAUSED,SEARCH,TARGET_CPA,25000000,0,0,0,0,0,0.0,0.0,0.0
